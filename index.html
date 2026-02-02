@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Predictive Maintenance Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🛠️ Machine Health Monitor</h1>
+    <div class="sensor-box">
+      <p>🌡️ Temperature: <span id="temp" class="value">--</span> °C</p>
+      <p>🔧 Vibration: <span id="vibration" class="value">--</span> Hz</p>
+    </div>
+    <div id="alert" class="alert hidden">⚠️ Maintenance Required!</div>
+    <button onclick="simulateData()">🔄 Simulate Reading</button>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

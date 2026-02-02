@@ -1,0 +1,11 @@
+﻿Timestamp,Machine,Temperature(C),Vibration(Hz),Status
+28-10-2025 09:00,Machine 1,65.2,35.1,OK
+28-10-2025 09:00,Machine 1,72.5,38.9,ALERT: High Temp
+28-10-2025 09:10,Machine 1,68,42.3,ALERT: High Vib
+28-10-2025 09:15,Machine 1,75.6,45.7,ALERT: Temp & Vib High
+28-10-2025 09:20,Machine 1,63.4,33.2,OK
+28-10-2025 09:25,Machine 1,69.8,39.5,OK
+28-10-2025 09:30,Machine 1,80.1,47,ALERT: Temp & Vib High
+28-10-2025 09:35,Machine 1,66.7,36.4,OK
+28-10-2025 09:40,Machine 1,71.3,41.2,ALERT: Temp & Vib High
+28-10-2025 09:45,Machine 1,64.9,34,OK
